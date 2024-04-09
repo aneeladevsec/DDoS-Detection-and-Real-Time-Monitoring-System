@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DDoS Attack Report</title>
+  <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='report.css') }}">
+
+ 
+</head>
+<body>
+  <button id="show-report-btn">Show Attack Report</button>
+
+  <div id="report-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <div id="report-container"></div>
+      <a href="/generate-pdf" target="_blank">Generate PDF Report</a>
+      <button id="generate-pdf-btn">Generate PDF Report</button>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename= 'report.js') }}"></script>
+</body>
+</html>

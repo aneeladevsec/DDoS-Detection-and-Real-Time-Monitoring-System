@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Real-time Alerts</title>
+  <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='alert.css') }}">
+
+   
+</head>
+<body>
+  <h1>Real Time Alerts</h1>
+  <div id="alert-container"></div>
+  <li class="item"><a href="#" onclick="showDDoSReport()">Real-time alerts</a></li>
+
+  <script src="{{ url_for('static', filename= 'alert.js') }}"></script>
+
+</body>
+</html>

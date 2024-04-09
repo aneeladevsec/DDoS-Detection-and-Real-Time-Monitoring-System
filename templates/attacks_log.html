@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Attack Logs</title>
+  <style>
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      padding: 8px;
+      border: 1px solid #ddd;
+    }
+  </style>
+</head>
+<body>
+  <h1>Attack Logs</h1>
+  <div id="attackLogs">
+    <!-- Attack logs will be inserted here -->
+  </div>
+  <script>
+    function fetchAttacks() {
+      fetch('/attacks')
+        .then(response => response.json())
+        .then(attacks => {
+          const table = document.createElement('table');
+          table.innerHTML = `
+            <tr>
+              <th>Timestamp</th>
+              <th>Source IP</th>
+              <th>Attack Type</th>
+            </tr>
+          `;
+          attacks.forEach(attack => {
+            const row = document.createElement('tr');
+            row.innerHTML = `
+              <td>${attack.timestamp}</td>
+              <td>${attack.source_ip}</td>
+              <td>${attack.attack_type}</td>
+            `;
+            table.appendChild(row);
+          });
+          const attackLogsDiv = document.getElementById('attackLogs');
+          attackLogsDiv.appendChild(table);
+        });
+    }
+    fetchAttacks();
+  </script>
+</body>
+</html>

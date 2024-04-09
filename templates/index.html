@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+    <!-- Fontawesome CDN Link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+</head>
+<body>
+    <nav class="sidebar">
+        <a href="#" class="logo">DDOS Detection</a>
+        <div class="menu-content">
+            <ul class="menu-items">
+                <div class="menu-title">Dashboard</div>
+                <li class="item">
+                    <div class="submenu-item">
+                        <span>Anomaly Detection </span>
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </0/network_traffic_monitor</a>
+                    <ul class="menu-items submenu">
+                        <div class="menu-title">
+                            <i class="fa-solid fa-chevron-left"></i>
+                            Anomaly Detection 
+                        </div>
+                        <li class="item"><a href="/detect_anomalies">Anomaly Detection </a></li>
+                    </ul>
+                </li>
+                <li class="item">
+                    <div class="submenu-item">
+                        <span>Real-time Visualization</span>
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </div>
+                    <ul class="menu-items submenu">
+                        <div class="menu-title">
+                            <i class="fa-solid fa-chevron-left"></i>
+                            Real-time Visualization
+                        </div>
+                        <li class="item"><a href='/traffic-visualization'>Real-time Visualization</a></li>
+
+                    </ul>
+                </li>
+
+                <li class="item">
+                    <div class="submenu-item">
+                        <span>Traffic Monitoring</span>
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </div>
+                    <ul class="menu-items submenu">
+                        <div class="menu-title">
+                            
+                            <i class="fa-solid fa-chevron-left"></i>
+                            Traffic Monitoring
+                        </div>
+                        <li class="item"><a href="/Traffic_Monitoring">Traffic Monitoring</a></li>
+                    </ul>
+                </li>
+ 
+
+                <li class="item">
+                    <div class="submenu-item">
+                        <span>DDoS Attack Report</span>
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </div>
+                    <ul class="menu-items submenu">
+                        <div class="menu-title">
+                            
+                            <i class="fa-solid fa-chevron-left"></i>
+                            DDoS Attack Report
+                        </div>
+                        <li class="item"><a href="/attack-report-html">DDoS Attack Report</a></li>
+                    </ul>
+                </li>
+
+                  <li class="item">
+    <div class="submenu-item">
+        <span>Real Time Alerts</span>
+        <i class="fa-solid fa-chevron-right"></i>
+    </div>
+    <ul class="menu-items submenu">
+        <div class="menu-title">
+            <i class="fa-solid fa-chevron-left"></i>
+            Real Time Alerts
+        </div>
+        <li class="item"><a href='/alert'>Real Time Alerts</a></li>
+
+    </ul>
+</li>
+            </ul>
+        </div>
+    </nav>
+
+    <nav class="navbar">
+        <i class="fa-solid fa-bars" id="sidebar-close"></i>
+    </nav>
+
+    <main class="main">
+        <h1>Admin Dashboard Panel</h1>
+    </main>
+
+    <script src="{{ url_for('static', filename= 'script.js') }}"></script>
+</body>
+</html>

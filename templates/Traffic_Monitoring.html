@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Traffic Monitoring</title>
+  <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='traffic_monitoring.css') }}">
+
+</head>
+<body>
+  <table id="traffic-table">
+    <thead>
+      <tr>
+        <th>Source IP</th>
+        <th>Destination IP</th>
+        <th>Protocol</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+  <table id="traffic-data"></table>
+  <script src="//cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.1/socket.io.min.js"></script>
+
+  <script src="{{ url_for('static', filename= 'traffic_monitoring.js') }}"></script>
+</body>
+</html>
