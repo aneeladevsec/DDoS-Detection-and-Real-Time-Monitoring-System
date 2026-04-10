@@ -46,25 +46,25 @@ socketio = SocketIO(app, async_mode='gevent')
 # Initialize the default Firebase app
 cred_default = credentials.Certificate('credentials.json')
 default_app = firebase_admin.initialize_app(cred_default, {
-    'databaseURL': 'https://ddos-real-time-deduction-default-rtdb.firebaseio.com/'
+    'databaseURL': 'https://firebaseio.com/'
 })
 
 # Initialize the secondary Firebase app
 cred_secondary = credentials.Certificate('credentials_secondary.json')
 secondary_app = firebase_admin.initialize_app(cred_secondary, {
-    'databaseURL': 'https://ddos-real-time-deduction-secondary-rtdb.firebaseio.com/'
+    'databaseURL': 'https://firebaseio.com/'
 }, name='secondary')
 
 # Verify that the default app has been initialized
 if not firebase_admin.get_app():
     firebase_admin.initialize_app(cred_default, {
-        'databaseURL': 'https://ddos-real-time-deduction-default-rtdb.firebaseio.com/'
+        'databaseURL': 'https://firebaseio.com/'
     })
 
 # Verify that the secondary app has been initialized
 if not firebase_admin.get_app('secondary'):
     firebase_admin.initialize_app(cred_secondary, {
-        'databaseURL': 'https://ddos-real-time-deduction-secondary-rtdb.firebaseio.com/'
+        'databaseURL': 'https://firebaseio.com/'
     }, name='secondary')
 # Reference to the database
 ref = db.reference('network_traffic')
