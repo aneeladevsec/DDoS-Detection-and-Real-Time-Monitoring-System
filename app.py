@@ -41,7 +41,7 @@ from flask_socketio import SocketIO, emit
 app = Flask(__name__)
 main = Blueprint('main', __name__)
  
-socketio = SocketIO(app) 
+socketio = SocketIO(app, async_mode='gevent')
  # Initialize Firebase Admin SDK
 # Initialize the default Firebase app
 cred_default = credentials.Certificate('credentials.json')
